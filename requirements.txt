@@ -1,0 +1,3 @@
+GitPython
+google-generativeai
+python-dotenv
